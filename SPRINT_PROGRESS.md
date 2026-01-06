@@ -2,3 +2,4 @@
 
 - 2026-01-05 09:00 +05:45 | Sprint 1 | Setup: initialize Foody Flutter frontend project structure
 - 2026-01-06 03:00 +05:45 | Sprint 1 | Register UI: build sign-up screen layout
+- 2026-01-06 21:00 +05:45 | Sprint 1 | Register validation: add name email and password checks
