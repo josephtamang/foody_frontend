@@ -6,3 +6,4 @@
 - 2026-01-07 15:00 +05:45 | Sprint 1 | Register flow: wire signup submit handler to API layer
 - 2026-01-08 09:00 +05:45 | Sprint 1 | Login UI: create login screen with reusable input widgets
 - 2026-01-09 03:00 +05:45 | Sprint 1 | Login UX: add password visibility toggle and loading state
+- 2026-01-09 21:00 +05:45 | Sprint 1 | Auth navigation: connect login and register routes
