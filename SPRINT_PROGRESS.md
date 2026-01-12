@@ -9,3 +9,4 @@
 - 2026-01-09 21:00 +05:45 | Sprint 1 | Auth navigation: connect login and register routes
 - 2026-01-10 15:00 +05:45 | Sprint 1 | Login validation: enforce required email and password before submit
 - 2026-01-11 09:00 +05:45 | Sprint 1 | Auth polish: align login and register button styles
+- 2026-01-12 09:00 +05:45 | Sprint 2 | Auth service: create API client methods for sign-in and sign-up
