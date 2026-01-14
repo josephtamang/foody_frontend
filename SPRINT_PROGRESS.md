@@ -12,3 +12,4 @@
 - 2026-01-12 09:00 +05:45 | Sprint 2 | Auth service: create API client methods for sign-in and sign-up
 - 2026-01-13 03:00 +05:45 | Sprint 2 | Auth state: introduce provider for authentication session
 - 2026-01-13 21:00 +05:45 | Sprint 2 | Token storage: persist access token in secure storage
+- 2026-01-14 15:00 +05:45 | Sprint 2 | Auth guard: redirect guests to login on protected routes
