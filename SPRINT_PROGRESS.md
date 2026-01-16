@@ -15,3 +15,4 @@
 - 2026-01-14 15:00 +05:45 | Sprint 2 | Auth guard: redirect guests to login on protected routes
 - 2026-01-15 09:00 +05:45 | Sprint 2 | Auth errors: map server auth failures to user-friendly alerts
 - 2026-01-16 03:00 +05:45 | Sprint 2 | Signup integration: connect register screen to auth provider
+- 2026-01-16 21:00 +05:45 | Sprint 2 | Login integration: connect login screen to auth provider
