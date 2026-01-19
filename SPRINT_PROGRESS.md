@@ -18,3 +18,4 @@
 - 2026-01-16 21:00 +05:45 | Sprint 2 | Login integration: connect login screen to auth provider
 - 2026-01-17 15:00 +05:45 | Sprint 2 | Logout action: clear token and reset auth state on signout
 - 2026-01-18 09:00 +05:45 | Sprint 2 | Auth tests: add unit tests for provider login and logout
+- 2026-01-19 09:00 +05:45 | Sprint 3 | User model: implement fromJson and toJson mapping
