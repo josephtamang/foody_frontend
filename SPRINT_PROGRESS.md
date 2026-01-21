@@ -21,3 +21,4 @@
 - 2026-01-19 09:00 +05:45 | Sprint 3 | User model: implement fromJson and toJson mapping
 - 2026-01-20 03:00 +05:45 | Sprint 3 | Restaurant model: add menu and category data entities
 - 2026-01-20 21:00 +05:45 | Sprint 3 | Request middleware: inject bearer token into API headers
+- 2026-01-21 15:00 +05:45 | Sprint 3 | Response middleware: normalize API error payloads
