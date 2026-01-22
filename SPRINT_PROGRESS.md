@@ -23,3 +23,4 @@
 - 2026-01-20 21:00 +05:45 | Sprint 3 | Request middleware: inject bearer token into API headers
 - 2026-01-21 15:00 +05:45 | Sprint 3 | Response middleware: normalize API error payloads
 - 2026-01-22 09:00 +05:45 | Sprint 3 | Auth repository: abstract authentication API operations
+- 2026-01-23 03:00 +05:45 | Sprint 3 | Catalog repository: add restaurant and menu fetch methods
