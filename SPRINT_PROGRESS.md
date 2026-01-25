@@ -26,3 +26,4 @@
 - 2026-01-23 03:00 +05:45 | Sprint 3 | Catalog repository: add restaurant and menu fetch methods
 - 2026-01-23 21:00 +05:45 | Sprint 3 | Model parser: handle null-safe defaults from backend payload
 - 2026-01-24 15:00 +05:45 | Sprint 3 | Viewmodel refactor: consume repository layer in auth screens
+- 2026-01-25 09:00 +05:45 | Sprint 3 | Error handling: centralize middleware exception translation
