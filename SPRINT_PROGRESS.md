@@ -27,3 +27,4 @@
 - 2026-01-23 21:00 +05:45 | Sprint 3 | Model parser: handle null-safe defaults from backend payload
 - 2026-01-24 15:00 +05:45 | Sprint 3 | Viewmodel refactor: consume repository layer in auth screens
 - 2026-01-25 09:00 +05:45 | Sprint 3 | Error handling: centralize middleware exception translation
+- 2026-01-26 09:00 +05:45 | Sprint 4 | Session store: persist login session using secure cookies
