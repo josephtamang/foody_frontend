@@ -32,3 +32,4 @@
 - 2026-01-27 21:00 +05:45 | Sprint 4 | Auto login: restore session during app startup
 - 2026-01-28 15:00 +05:45 | Sprint 4 | Token refresh: renew expired access token silently
 - 2026-01-29 09:00 +05:45 | Sprint 4 | Session timeout: force signout for invalid cookie state
+- 2026-01-30 03:00 +05:45 | Sprint 4 | Login UX: prefill remembered account on signin page
