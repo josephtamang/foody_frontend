@@ -36,3 +36,4 @@
 - 2026-01-30 21:00 +05:45 | Sprint 4 | Logout flow: clear cookie jar and secure storage
 - 2026-01-31 15:00 +05:45 | Sprint 4 | Session logger: add debug traces for cookie lifecycle
 - 2026-02-01 09:00 +05:45 | Sprint 4 | Cookie fix: resolve first-launch race in session restore
+- 2026-02-02 09:00 +05:45 | Sprint 5 | Forgot password UI: create reset request screen
