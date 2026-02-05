@@ -40,3 +40,4 @@
 - 2026-02-03 03:00 +05:45 | Sprint 5 | Forgot password API: integrate send reset link endpoint
 - 2026-02-03 21:00 +05:45 | Sprint 5 | Reset code UI: add OTP verification input screen
 - 2026-02-04 15:00 +05:45 | Sprint 5 | Reset password UI: add new password and confirm form
+- 2026-02-05 09:00 +05:45 | Sprint 5 | Reset validation: enforce password strength and match checks
