@@ -45,3 +45,4 @@
 - 2026-02-06 21:00 +05:45 | Sprint 5 | Reset feedback: show success and failure status banners
 - 2026-02-07 15:00 +05:45 | Sprint 5 | Security hardening: mask reset code and limit retry attempts
 - 2026-02-08 09:00 +05:45 | Sprint 5 | Navigation fix: correct forgot password back-stack behavior
+- 2026-02-09 09:00 +05:45 | Sprint 6 | Home feed: fetch and render restaurant list on launch
