@@ -48,3 +48,4 @@
 - 2026-02-09 09:00 +05:45 | Sprint 6 | Home feed: fetch and render restaurant list on launch
 - 2026-02-10 03:00 +05:45 | Sprint 6 | Menu screen: display categorized menu items by restaurant
 - 2026-02-10 21:00 +05:45 | Sprint 6 | Cart state: implement add remove and quantity update actions
+- 2026-02-11 15:00 +05:45 | Sprint 6 | Checkout UI: build order summary and delivery address form
