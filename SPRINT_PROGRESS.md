@@ -52,3 +52,4 @@
 - 2026-02-12 09:00 +05:45 | Sprint 6 | Checkout API: submit authenticated order payload
 - 2026-02-13 03:00 +05:45 | Sprint 6 | Order tracking: add live order status timeline screen
 - 2026-02-13 21:00 +05:45 | Sprint 6 | Profile page: add user account details and edit action
+- 2026-02-14 15:00 +05:45 | Sprint 6 | Loading UX: implement skeleton placeholders for async views
