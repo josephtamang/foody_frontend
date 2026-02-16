@@ -54,3 +54,4 @@
 - 2026-02-13 21:00 +05:45 | Sprint 6 | Profile page: add user account details and edit action
 - 2026-02-14 15:00 +05:45 | Sprint 6 | Loading UX: implement skeleton placeholders for async views
 - 2026-02-15 09:00 +05:45 | Sprint 6 | Cart reliability: handle empty cart and network retry states
+- 2026-02-16 09:00 +05:45 | Sprint 7 | Notifications: register device token for push updates
