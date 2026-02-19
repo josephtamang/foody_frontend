@@ -58,3 +58,4 @@
 - 2026-02-17 03:00 +05:45 | Sprint 7 | Deep links: route password reset links into app screens
 - 2026-02-17 21:00 +05:45 | Sprint 7 | Accessibility: improve semantic labels on auth and checkout
 - 2026-02-18 15:00 +05:45 | Sprint 7 | Performance: reduce unnecessary provider rebuilds
+- 2026-02-19 09:00 +05:45 | Sprint 7 | Theming: finalize brand colors and shared button styles
