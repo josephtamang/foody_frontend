@@ -1,3 +1,64 @@
 # Foody Frontend Sprint Progress
 
 - 2026-01-05 09:00 +05:45 | Sprint 1 | Setup: initialize Foody Flutter frontend project structure
+- 2026-01-06 03:00 +05:45 | Sprint 1 | Register UI: build sign-up screen layout
+- 2026-01-06 21:00 +05:45 | Sprint 1 | Register validation: add name email and password checks
+- 2026-01-07 15:00 +05:45 | Sprint 1 | Register flow: wire signup submit handler to API layer
+- 2026-01-08 09:00 +05:45 | Sprint 1 | Login UI: create login screen with reusable input widgets
+- 2026-01-09 03:00 +05:45 | Sprint 1 | Login UX: add password visibility toggle and loading state
+- 2026-01-09 21:00 +05:45 | Sprint 1 | Auth navigation: connect login and register routes
+- 2026-01-10 15:00 +05:45 | Sprint 1 | Login validation: enforce required email and password before submit
+- 2026-01-11 09:00 +05:45 | Sprint 1 | Auth polish: align login and register button styles
+- 2026-01-12 09:00 +05:45 | Sprint 2 | Auth service: create API client methods for sign-in and sign-up
+- 2026-01-13 03:00 +05:45 | Sprint 2 | Auth state: introduce provider for authentication session
+- 2026-01-13 21:00 +05:45 | Sprint 2 | Token storage: persist access token in secure storage
+- 2026-01-14 15:00 +05:45 | Sprint 2 | Auth guard: redirect guests to login on protected routes
+- 2026-01-15 09:00 +05:45 | Sprint 2 | Auth errors: map server auth failures to user-friendly alerts
+- 2026-01-16 03:00 +05:45 | Sprint 2 | Signup integration: connect register screen to auth provider
+- 2026-01-16 21:00 +05:45 | Sprint 2 | Login integration: connect login screen to auth provider
+- 2026-01-17 15:00 +05:45 | Sprint 2 | Logout action: clear token and reset auth state on signout
+- 2026-01-18 09:00 +05:45 | Sprint 2 | Auth tests: add unit tests for provider login and logout
+- 2026-01-19 09:00 +05:45 | Sprint 3 | User model: implement fromJson and toJson mapping
+- 2026-01-20 03:00 +05:45 | Sprint 3 | Restaurant model: add menu and category data entities
+- 2026-01-20 21:00 +05:45 | Sprint 3 | Request middleware: inject bearer token into API headers
+- 2026-01-21 15:00 +05:45 | Sprint 3 | Response middleware: normalize API error payloads
+- 2026-01-22 09:00 +05:45 | Sprint 3 | Auth repository: abstract authentication API operations
+- 2026-01-23 03:00 +05:45 | Sprint 3 | Catalog repository: add restaurant and menu fetch methods
+- 2026-01-23 21:00 +05:45 | Sprint 3 | Model parser: handle null-safe defaults from backend payload
+- 2026-01-24 15:00 +05:45 | Sprint 3 | Viewmodel refactor: consume repository layer in auth screens
+- 2026-01-25 09:00 +05:45 | Sprint 3 | Error handling: centralize middleware exception translation
+- 2026-01-26 09:00 +05:45 | Sprint 4 | Session store: persist login session using secure cookies
+- 2026-01-27 03:00 +05:45 | Sprint 4 | Cookie manager: attach cookie jar to Dio client
+- 2026-01-27 21:00 +05:45 | Sprint 4 | Auto login: restore session during app startup
+- 2026-01-28 15:00 +05:45 | Sprint 4 | Token refresh: renew expired access token silently
+- 2026-01-29 09:00 +05:45 | Sprint 4 | Session timeout: force signout for invalid cookie state
+- 2026-01-30 03:00 +05:45 | Sprint 4 | Login UX: prefill remembered account on signin page
+- 2026-01-30 21:00 +05:45 | Sprint 4 | Logout flow: clear cookie jar and secure storage
+- 2026-01-31 15:00 +05:45 | Sprint 4 | Session logger: add debug traces for cookie lifecycle
+- 2026-02-01 09:00 +05:45 | Sprint 4 | Cookie fix: resolve first-launch race in session restore
+- 2026-02-02 09:00 +05:45 | Sprint 5 | Forgot password UI: create reset request screen
+- 2026-02-03 03:00 +05:45 | Sprint 5 | Forgot password API: integrate send reset link endpoint
+- 2026-02-03 21:00 +05:45 | Sprint 5 | Reset code UI: add OTP verification input screen
+- 2026-02-04 15:00 +05:45 | Sprint 5 | Reset password UI: add new password and confirm form
+- 2026-02-05 09:00 +05:45 | Sprint 5 | Reset validation: enforce password strength and match checks
+- 2026-02-06 03:00 +05:45 | Sprint 5 | Reset flow: connect code verification to password update call
+- 2026-02-06 21:00 +05:45 | Sprint 5 | Reset feedback: show success and failure status banners
+- 2026-02-07 15:00 +05:45 | Sprint 5 | Security hardening: mask reset code and limit retry attempts
+- 2026-02-08 09:00 +05:45 | Sprint 5 | Navigation fix: correct forgot password back-stack behavior
+- 2026-02-09 09:00 +05:45 | Sprint 6 | Home feed: fetch and render restaurant list on launch
+- 2026-02-10 03:00 +05:45 | Sprint 6 | Menu screen: display categorized menu items by restaurant
+- 2026-02-10 21:00 +05:45 | Sprint 6 | Cart state: implement add remove and quantity update actions
+- 2026-02-11 15:00 +05:45 | Sprint 6 | Checkout UI: build order summary and delivery address form
+- 2026-02-12 09:00 +05:45 | Sprint 6 | Checkout API: submit authenticated order payload
+- 2026-02-13 03:00 +05:45 | Sprint 6 | Order tracking: add live order status timeline screen
+- 2026-02-13 21:00 +05:45 | Sprint 6 | Profile page: add user account details and edit action
+- 2026-02-14 15:00 +05:45 | Sprint 6 | Loading UX: implement skeleton placeholders for async views
+- 2026-02-15 09:00 +05:45 | Sprint 6 | Cart reliability: handle empty cart and network retry states
+- 2026-02-16 09:00 +05:45 | Sprint 7 | Notifications: register device token for push updates
+- 2026-02-17 03:00 +05:45 | Sprint 7 | Deep links: route password reset links into app screens
+- 2026-02-17 21:00 +05:45 | Sprint 7 | Accessibility: improve semantic labels on auth and checkout
+- 2026-02-18 15:00 +05:45 | Sprint 7 | Performance: reduce unnecessary provider rebuilds
+- 2026-02-19 09:00 +05:45 | Sprint 7 | Theming: finalize brand colors and shared button styles
+- 2026-02-20 03:00 +05:45 | Sprint 7 | Test coverage: add widget tests for login and reset flows
+- 2026-02-20 21:00 +05:45 | Sprint 7 | Release prep: clean debug logs and update app metadata
+- 2026-02-21 15:00 +05:45 | Sprint 7 | Documentation: add sprint 1 to sprint 7 completion notes
